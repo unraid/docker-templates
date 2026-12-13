@@ -6,10 +6,11 @@
 <Beta>False</Beta>
 <Category>Tools:System</Category>
 <multiLanguage>true</multiLanguage>
-<Name>Community Applications</Name>
+<Name>Community Applications Next</Name>
 <Description>
-This is THE place to find add-on applications for your Unraid server.
+This is THE place to find add-on applications for your Unraid server.  The Beta version of the next Community Applications.  Please try it out.
 </Description>
+<Beta>true</Beta>
 <MinVer>6.4.0</MinVer>
 <Date>2019-02-09</Date>
 <Support>https://github.com/unraid/community.applications/issues</Support>
