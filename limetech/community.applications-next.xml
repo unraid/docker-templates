@@ -7,7 +7,10 @@
 <Category>Tools:System</Category>
 <multiLanguage>true</multiLanguage>
 <Name>Community Applications Next</Name>
-<Requires>Note that you may get an alert error after this is installed.   Hitting OK and then reloading the tab will fix it.   This is a by-product of switching to a completely different codebase on a legacy version of CA.</Requires>
+<Requires>Note that you may get an alert error after this is installed.   Hitting OK and then reloading the tab will fix it.   This is a by-product of switching to a completely different codebase on a legacy version of CA.
+
+If you want to go back to the production version of CA, then uninstall Community Applications from the Plugins Tab.   Then going to the Apps tab will give you the option to reinstall the production version
+</Requires>
 <Description>
 This is THE place to find add-on applications for your Unraid server.  The Beta version of the next Community Applications.  Please try it out.
 </Description>
