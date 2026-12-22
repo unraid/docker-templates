@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Maintainer>
-<Icon>https://craftassets.unraid.net/uploads/Social-Circle-@2x.png</Icon>
+<Icon>https://raw.githubusercontent.com/unraid/docker-templates/master/images/maintainer-icon.png</Icon>
 <Profile>
 Lime Technology Inc is the maker of Unraid OS. Unraid is an OS for personal and small business use that brings enterprise-class features letting you configure your computer systems to maximize performance and capacity using any combination of applications, VMs, storage devices, and hardware.
 </Profile>
