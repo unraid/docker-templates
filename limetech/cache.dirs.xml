@@ -4,6 +4,7 @@
 <PluginURL>https://raw.githubusercontent.com/unraid/cache_dirs/master/dlandon.cache.dirs.plg</PluginURL>
 <PluginAuthor>Limetech</PluginAuthor>
 <Beta>False</Beta>
+<Deprecated>true</Deprecated>
 <MinVer>6.12</MinVer>
 <Category>Tools:System, Plugins</Category>
 <Date>2024-04-25</Date>
