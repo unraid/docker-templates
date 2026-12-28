@@ -9,7 +9,8 @@
 <Date>2024-04-25</Date>
 <License>GPL Licensed</License>
 <multiLanguage>true</multiLanguage>
-<Name>Dynamix Cache Directories</Name>
+<Name>Dynamix Cache Directories v3</Name>
+<ExtraSearchTerms>folder%20caching</ExtraSearchTerms>
 <Description>
 Keeps folder information in memory to prevent unnecessary disk spin up. Dynamix builds a GUI front-end to allow entering of parameters for the cache_dirs script which is running in the background.
 </Description>
