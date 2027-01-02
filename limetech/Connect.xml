@@ -3,7 +3,6 @@
 <Plugin>True</Plugin>
 <PluginURL>https://stable.dl.unraid.net/unraid-api/dynamix.unraid.net.plg</PluginURL>
 <PluginAuthor>limetech</PluginAuthor>
-<Beta>True</Beta>
 <Category>Tools:System</Category>
 <Name>Unraid Connect</Name>
 <Description>
